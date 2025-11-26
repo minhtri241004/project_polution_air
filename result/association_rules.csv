@@ -1,0 +1,9 @@
+item1,item2,support_pair,confidence
+low_SO2,low_Benzene,6970,0.19442119944211994
+high_Benzene,high_Toluene,4015,0.6356871437618746
+high_SO2,high_Toluene,3003,0.1589141133513256
+low_O3,low_Benzene,6622,0.2770479457785959
+low_Benzene,low_Toluene,9186,0.7692178864511807
+low_SO2,low_Toluene,7059,0.19690376569037657
+low_O3,low_Toluene,7245,0.30311271023345326
+low_SO2,low_O3,6821,0.1902649930264993
